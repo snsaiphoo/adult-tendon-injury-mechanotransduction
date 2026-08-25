@@ -164,7 +164,7 @@ saveRDS(
   file.path(data_dir, "combined_manual_annotated.rds")
 )
 
-combined <- readRDS(file.path(data_dir,"combined_manual_annotated.rds"))
+combined_manual_annotated <- readRDS(file.path(data_dir,"combined_manual_annotated.rds"))
 
 # Overall composition
 library(ggplot2)

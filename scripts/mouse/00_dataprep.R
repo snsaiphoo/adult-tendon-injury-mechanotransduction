@@ -22,6 +22,13 @@ wt <- CreateSeuratObject(counts = wt_counts, min.cells = 3, min.features = 200, 
 i1d <- CreateSeuratObject(counts = i1d_counts, min.cells = 3, min.features = 200, project = "I1D")
 i7d <- CreateSeuratObject(counts = i7d_counts, min.cells = 3, min.features = 200, project = "I7D")
 i30d <- CreateSeuratObject(counts = i30d_counts, min.cells = 3, min.features = 200, project = "I30D")
+
+# # Convert into Seurat objects
+wt <- CreateSeuratObject(counts = wt_counts, project = "WT")
+i1d <- CreateSeuratObject(counts = i1d_counts, project = "I1D")
+i7d <- CreateSeuratObject(counts = i7d_counts, project = "I7D")
+i30d <- CreateSeuratObject(counts = i30d_counts, project = "I30D")
+
 # 
 set.seed(123)
 
@@ -49,6 +56,7 @@ wt <- preprocess_pca(wt)
 # Doublet Finder for WT
 plot_elbow(wt, ndims = 50)
 pcs_to_use <- 1:25
+
 bcmvn <- find_best_pk(wt, pcs = pcs_to_use)
 wt <- run_doubletfinder(wt, pcs = 1:25, pK = 0.28)
 
@@ -63,11 +71,13 @@ wt_clean <- subset(wt, cells = singlet_cells)
 ncol(wt)
 ncol(wt_clean)
 
+wt_clean <- readRDS("../../data/wt_singlets.rds")
+
 cat("Before doublet removal:", ncol(wt), "cells\n")
 cat("After doublet removal:", ncol(wt_clean), "cells\n")
 cat("Removed:", ncol(wt) - ncol(wt_clean), "doublets\n")
 
-saveRDS(wt_clean, "../../data/wt_singlets.rds")
+#saveRDS(wt_clean, "../../data/wt_singlets.rds")
 
 # Preprocessing for I1D
 i1d <- plot_qc(i1d)
@@ -90,6 +100,8 @@ i1d_clean <- subset(i1d, cells = singlet_cells)
 
 ncol(i1d)
 ncol(i1d_clean)
+
+i1d_clean <- readRDS("../../data/i1d_singlets.rds")
 
 cat("Before doublet removal:", ncol(i1d), "cells\n")
 cat("After doublet removal:", ncol(i1d_clean), "cells\n")
@@ -119,6 +131,8 @@ i7d_clean <- subset(i7d, cells = singlet_cells)
 ncol(i7d)
 ncol(i7d_clean)
 
+i7d_clean <- readRDS("../../data/i7d_singlets.rds")
+
 cat("Before doublet removal:", ncol(i7d), "cells\n")
 cat("After doublet removal:", ncol(i7d_clean), "cells\n")
 cat("Removed:", ncol(i7d) - ncol(i7d_clean), "doublets\n")
@@ -144,8 +158,11 @@ singlet_cells <- rownames(i30d@meta.data)[i30d@meta.data[[df_col]] == "Singlet"]
 
 i30d_clean <- subset(i30d, cells = singlet_cells)
 
+
 ncol(i30d)
 ncol(i30d_clean)
+
+i30d_clean <- readRDS("../../data/i30d_singlets.rds")
 
 cat("Before doublet removal:", ncol(i30d), "cells\n")
 cat("After doublet removal:", ncol(i30d_clean), "cells\n")

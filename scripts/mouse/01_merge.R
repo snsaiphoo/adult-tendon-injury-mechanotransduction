@@ -14,6 +14,11 @@ i1d_clean  <- readRDS(file.path(data_dir, "i1d_singlets.rds"))
 i7d_clean  <- readRDS(file.path(data_dir, "i7d_singlets.rds"))
 i30d_clean <- readRDS(file.path(data_dir, "i30d_singlets.rds"))
 
+wt_clean   <- readRDS(file.path(data_dir, "wt.rds"))
+i1d_clean  <- readRDS(file.path(data_dir, "i1d.rds"))
+i7d_clean  <- readRDS(file.path(data_dir, "i7d.rds"))
+i30d_clean <- readRDS(file.path(data_dir, "i30d.rds"))
+
 # Make sure condition metadata is present
 wt_clean$condition   <- "WT"
 i1d_clean$condition  <- "I1D"
@@ -30,6 +35,13 @@ i30d_clean <- DietSeurat(i30d_clean, assays = "RNA", layers = "counts", dimreduc
 combined <- merge(
   wt_clean,
   y = c(i1d_clean, i7d_clean, i30d_clean),
+  add.cell.ids = c("WT", "I1D", "I7D", "I30D"),
+  project = "TendonHealing"
+)
+
+combined <- merge(
+  wt,
+  y = c(i1d, i7d, i30d),
   add.cell.ids = c("WT", "I1D", "I7D", "I30D"),
   project = "TendonHealing"
 )
@@ -52,11 +64,12 @@ table(combined$condition)
 Layers(combined[["RNA"]])
 format(object.size(combined), units = "GB")
 
+dim(combined)
 # Save merged count-only object
-saveRDS(
-  combined,
-  file.path(data_dir, "combined_singlets_counts_only.rds")
-)
+# saveRDS(
+#   combined,
+#   file.path(data_dir, "combined_singlets_counts_only.rds")
+# )
 
 # Clean memory
 rm(wt_clean, i1d_clean, i7d_clean, i30d_clean)
