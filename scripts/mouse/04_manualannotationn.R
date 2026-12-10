@@ -6,7 +6,7 @@ library(patchwork)
 set.seed(123)
 
 data_dir <- "../../data"
-fig_dir <- "../results/01_figures_all"
+fig_dir <- "../results/01_scRNA"
 
 combined <- readRDS(file.path(data_dir, "combined_processed_resolutions_REPRODUCED_umap.rds"))
 markers <- readRDS(file.path(data_dir, "markers_res0.5.rds"))

@@ -1,0 +1,51 @@
+R version 4.5.0 (2025-04-11)
+Platform: x86_64-pc-linux-gnu
+Running under: AlmaLinux 9.8 (Olive Jaguar)
+
+Matrix products: default
+BLAS/LAPACK: FlexiBIAS IMKL; LAPACK version 3.11.0
+
+locale:
+[1] LC_CTYPE=C.UTF-8       LC_NUMERIC=C           LC_TIME=C.UTF-8
+[4] LC_COLLATE=C.UTF-8     LC_MONETARY=C.UTF-8    LC_MESSAGES=C.UTF-8
+[7] LC_PAPER=C.UTF-8       LC_NAME=C              LC_ADDRESS=C
+[10] LC_TELEPHONE=C.UTF-8    LC_MEASUREMENT=C.UTF-8    LC_IDENTIFICATION=C.UTF-8
+
+time zone: Canada/Eastern
+tzcode source: system (glibc)
+
+attached base packages:
+[1] stats graphics grDevices utils datasets methods base
+
+loaded via a namespace (and not attached):
+Rdpack 2.6.6; deldir 2.0-4; pbapply 1.7-5; gridExtra 2.3.1
+rlang 1.3.0; magrittr 2.0.5; RcppAnnoy 0.0.23; otel 0.2.0
+monocle3 1.4.27; compiler 4.5.0; spatstat.geom 3.8-2; matrixStats 1.5.0
+ggridges 0.5.7; reshape2 1.4.5; png 0.1-9; vctrs 0.7.3
+stringr 1.6.0; pkgconfig 2.0.3; fastmap 1.2.0; XVector 0.50.0
+promises 1.5.0; nloptr 2.2.1; purrr 1.2.2; jsonlite 2.0.0
+goftest 1.2-3; later 1.4.8; DelayedArray 0.36.1; spatstat.utils 3.2-5
+irlba 2.3.7; parallel 4.5.0; cluster 2.1.8.1; R6 2.6.1
+ica 1.0-3; spatstat.data 3.1-9; stringi 1.8.9; RColorBrewer 1.1-3
+reticulate 1.47.0; spatstat.univar 3.2-0; parallelly 1.48.0; boot 1.3-31
+scattermore 1.2; sctransform 0.4.3; IRanges 2.44.0; httpuv 1.6.17
+Matrix 1.7-3; splines 4.5.0; igraph 2.3.3; tidyselect 1.2.1
+abind 1.4-8; tibble 3.3.1; plyr 1.8.9; Biobase 2.70.0
+S4Vectors 0.48.1; shiny 1.14.0; S7 0.2.2; ROCR 1.0-12
+Rtsne 0.17; future 1.75.0; fastDummies 1.7.6; survival 3.8-3
+polyclip 1.10-7; fitdistrplus 1.2-6; pillar 1.11.1; MatrixGenerics 1.22.0
+Seurat 5.5.1; KernSmooth 2.23-26; stats4 4.5.0; reformulas 0.4.4
+plotly 4.12.1; generics 0.1.4; RcppHNSW 0.7.0; sp 2.2-3
+SummarizedExperiment 1.40.0; ggplot2 4.0.3; scales 1.4.0; minqa 1.2.8
+globals 0.19.1; xtable 1.8-8; data.table 1.18.6.1; lme4 2.0-6
+RSpectra 0.16-2; RANN 2.6.3; dotCall64 1.2; cowplot 1.2.0
+tidyr 1.3.2; rbibutils 2.4.1; SingleCellExperiment 1.32.0; nlme 3.1-168
+patchwork 1.3.2; cli 3.6.6; spatstat.sparse 3.2-0; spam 2.11-4
+S4Arrays 1.10.1; viridisLite 0.4.3; dplyr 1.2.1; uwot 0.2.5
+gtable 0.3.6; digest 0.6.39; progressr 1.0.0; BiocGenerics 0.56.0
+SparseArray 1.10.10; ggrepel 0.9.8; htmlwidgets 1.6.4; SeuratObject 5.4.0
+farver 2.1.2; htmltools 0.5.9; lifecycle 1.0.5; httr 1.4.9
+mime 0.13; MASS 7.3-65
+
+Additional package version confirmed separately on the cluster:
+UCell 2.14.0

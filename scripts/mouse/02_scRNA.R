@@ -8,7 +8,7 @@ set.seed(123)
 
 # Define directories
 data_dir <- "../../data"
-fig_dir  <- "../results/01_figures_all"
+fig_dir  <- "../results/01_scRNA"
 
 combined <- readRDS(file.path(data_dir, "combined_singlets_counts_only.rds"))
 

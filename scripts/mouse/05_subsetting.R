@@ -6,7 +6,7 @@ library(ggplot2)
 library(clustree)
 
 data_dir <- "../../data"
-fig_dir <- "../../results/01_figures_all"
+fig_dir <- "../../results/01_scRNA"
 
 # Subsetting the mesenchymal populations
 combined <- readRDS(file.path(data_dir, "combined_manual_annotated.rds"))
