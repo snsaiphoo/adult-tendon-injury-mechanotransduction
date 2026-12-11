@@ -37,7 +37,7 @@ msigdb_gene_sets <- all_gs %>%
   split(x = .$gene_symbol, f = .$gs_name)
 
 # Customized gene sets
-yap_taz_signature <- c("Ctgf", "Cyr61", "Ankrd1", "Amotl2", "Lats2", "Ccnd1", "Birc5")
+yap_taz_signature <- c("Ctgf", "Cyr61", "Ankrd1", "Amotl2", "Lats2", "Ccnd1")
 
 Integrin_FAK_Core <- c("Itgb1", "Ilk", "Itga5", "Itgav", "Ptk2", "Vcl", "Pxn", "Tln1", "Zyx")
 
