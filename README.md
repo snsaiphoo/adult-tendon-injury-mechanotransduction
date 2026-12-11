@@ -90,7 +90,7 @@ The primary analysis was performed using R on the **Digital Research Alliance of
 
 - R version: 4.5.0
 - Operating system: AlmaLinux 9.8
-- Seurat: 5.5.1
+- Seurat: 5.6.0
 - SeuratObject: 5.4.0
 - Monocle3: 1.4.27
 - UCell: 2.14.0
